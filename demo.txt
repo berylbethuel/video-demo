@@ -1,1 +1,2 @@
-This is my Git demonstration file.
+This is my first Git demonstration file.
+This is my second commit demonstration line.
